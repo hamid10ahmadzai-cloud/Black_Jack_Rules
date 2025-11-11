@@ -1,0 +1,57 @@
+body {
+    background-color: aqua;
+    text-align: center;
+}
+.center {
+    text-align: center;
+}
+.right {
+    text-align: right;
+}
+.header {
+    color: red;
+}
+#ACE {
+    display: flex;
+    width: 100px;
+    margin-right: 10px;
+    margin-bottom: 5px;
+    
+}
+#Ace {
+    display: flex;
+    justify-content: center;
+}
+#King {
+    display: flex;
+    justify-content: center;
+}
+#KING {
+    display: flex;
+    width: 100px;
+    margin-right: 10px;
+    margin-bottom: 5px;
+}
+#Queen {
+    display: flex;
+    justify-content: center;
+}
+#QUEEN {
+    display: flex;
+    width: 100px;
+    margin-right: 10px;
+    margin-bottom: 5px;
+}
+.Card {
+    display: flex;
+    justify-content: center;
+}
+.CARD {
+    display: flex;
+    width: 100px;
+    margin-right: 10px;
+    margin-bottom: 5px;
+}
+a {
+    font-size: 100px;
+}
